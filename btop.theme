@@ -1,0 +1,80 @@
+# Main background
+theme[main_bg]="#f5f5f0"    
+
+# Main text color
+theme[main_fg]="#4d4d4d"    
+
+# Title color for boxes
+theme[title]="#639440"      
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#4181b6"      
+
+# Background color of selected items
+theme[selected_bg]="#e8e8e3"
+
+# Foreground color of selected items
+theme[selected_fg]="#c08145"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#c5c5c0"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#3a3a3a" 
+
+# Misc colors for processes box
+theme[proc_misc]="#4d4d4d"
+
+# Cpu/mem/net box outline color
+theme[cpu_box]="#4181b6"
+theme[mem_box]="#4181b6"
+theme[net_box]="#4181b6"
+theme[proc_box]="#4181b6"
+
+# Box divider line
+theme[div_line]="#c5c5c0"
+
+# Temperature graph colors
+theme[temp_start]="#639440" 
+theme[temp_mid]="#c09950"  
+theme[temp_end]="#c08145"  
+
+# CPU graph colors
+theme[cpu_start]="#639440" 
+theme[cpu_mid]="#7aab57"   
+theme[cpu_end]="#92c26e"   
+
+# Mem/Disk free meter
+theme[free_start]="#4181b6"
+theme[free_mid]="#5a9acc"
+theme[free_end]="#73b3e2"  
+
+# Mem/Disk cached meter
+theme[cached_start]="#639440"
+theme[cached_mid]="#7aab57"
+theme[cached_end]="#92c26e"
+
+# Mem/Disk available meter
+theme[available_start]="#4181b6"
+theme[available_mid]="#5a9acc"
+theme[available_end]="#73b3e2"
+
+# Mem/Disk used meter
+theme[used_start]="#c09950"
+theme[used_mid]="#d4a06a"
+theme[used_end]="#be535b"
+
+# Download graph colors
+theme[download_start]="#4181b6"
+theme[download_mid]="#5a9acc"
+theme[download_end]="#346a99"
+
+# Upload graph colors
+theme[upload_start]="#346a99"
+theme[upload_mid]="#639440"
+theme[upload_end]="#7aab57"
+
+# Process box gradients
+theme[process_start]="#639440" 
+theme[process_mid]="#c09950"   
+theme[process_end]="#be535b"   

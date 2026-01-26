@@ -1,0 +1,50 @@
+@define-color background #e8e8e3;
+@define-color foreground #4d4d4d;
+@define-color hover #d5d5d0;
+@define-color selected #639440;
+@define-color warning #c09950;
+@define-color critical #be535b;
+@define-color border alpha(@accent, 0.7);
+@define-color accent #639440;
+@define-color base-bg #f5f5f0;
+
+#clock,
+#battery,
+#pulseaudio,
+#network,
+#tray {
+    color: @foreground;
+}
+
+#battery.charging, 
+#battery.plugged {
+    color: @accent;
+}
+
+#battery.warning:not(.charging) {
+    color: @warning;
+}
+
+#battery.critical:not(.charging) {
+    background-color: @critical;
+    color: @base-bg;
+    border-radius: 8px;
+}
+
+#pulseaudio.muted {
+    color: @critical;
+}
+
+#network.disconnected {
+    color: @critical;
+}
+
+tooltip {
+    background-color: @background;
+    border: 2px solid @accent;
+    border-radius: 8px;
+}
+
+tooltip label {
+    color: @foreground;
+}
